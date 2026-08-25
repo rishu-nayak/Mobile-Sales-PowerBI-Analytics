@@ -8,6 +8,21 @@ The **Mobile Sales Analytics Dashboard** is an interactive Business Intelligence
 
 The project transforms mobile sales data into an interactive dashboard that helps analyze:
 
+
+## 📊 Dashboard Preview
+
+### 1. Mobile Sales Overview
+
+![Mobile Sales Overview](Screenshots/mobile-sales-overview.png.png)
+
+### 2. MTD / QTD / YTD Analysis
+
+![MTD QTD YTD Analysis](Screenshots/mtd-qtd-ytd-analysis.png.png)
+
+### 3. Same Period Last Year
+
+![Same Period Last Year](Screenshots/same-period-last-year.png.png)
+
 * 💰 Total Sales
 * 📦 Total Quantity
 * 🧾 Total Transactions
@@ -149,158 +164,6 @@ These calculations help a business monitor:
 * Cumulative sales progress
 
 
-# 3️⃣ Same Period Last Year Analysis
-
-The third page focuses on **year-over-year performance analysis**.
-
-The dashboard compares:
-
-```text
-Current Sales
-      VS
-Same Period Last Year
-```
-
-The comparison can be analyzed by:
-
-* Year
-* Quarter
-* Month
-* Day
-
-For the displayed 2023 April example:
-
-```text
-Current Sales       ≈ ₹21.43M
-Same Period LY      ≈ ₹19.32M
-```
-
-This allows the business to evaluate whether sales performance has improved or declined compared with the corresponding previous period.
-
-
-# 🧮 DAX & Time Intelligence
-
-DAX was used to create analytical measures and time-based calculations.
-
-Important measures include:
-
-* Total Sales
-* Average Price
-* Total Transaction
-* Total Quantity
-* MTD Sales
-* QTD Sales
-* YTD Sales
-* Same Period Last Year
-* Sales Growth %
-
-Example:
-
-```DAX
-Total Sales =
-SUM(Sales[Total_Sales])
-```
-
-```DAX
-Average Price =
-AVERAGE(Sales[Price])
-```
-
-```DAX
-Total Quantity =
-SUM(Sales[Quantity])
-```
-
-```DAX
-Total Transaction =
-DISTINCTCOUNT(Sales[Transaction_ID])
-```
-
-### MTD
-
-```DAX
-MTD Sales =
-TOTALMTD(
-    [Total Sales],
-    'Date'[Date]
-)
-```
-
-### QTD
-
-```DAX
-QTD Sales =
-TOTALQTD(
-    [Total Sales],
-    'Date'[Date]
-)
-```
-
-### YTD
-
-```DAX
-YTD Sales =
-TOTALYTD(
-    [Total Sales],
-    'Date'[Date]
-)
-```
-
-### Same Period Last Year
-
-```DAX
-Same Period Last Year =
-CALCULATE(
-    [Total Sales],
-    SAMEPERIODLASTYEAR('Date'[Date])
-)
-```
-
-### Sales Growth %
-
-```DAX
-Sales Growth % =
-DIVIDE(
-    [Total Sales] - [Same Period Last Year],
-    [Same Period Last Year],
-    0
-)
-```
-
-# 🔄 Data Preparation
-
-The project uses Power Query for data preparation and transformation.
-
-Typical preparation activities include:
-
-* Data type validation
-* Date formatting
-* Missing-value checks
-* Duplicate checks
-* Column transformation
-* Data validation
-* Preparing fields for analysis
-
-The final repository should document only the transformations actually performed in the Power BI file.
-
----
-
-# 🗂️ Data Modeling
-
-The Power BI model supports:
-
-* Date-based analysis
-* Sales calculations
-* Product analysis
-* Brand analysis
-* Payment analysis
-* Geographic analysis
-* Time intelligence
-
-A properly structured model allows DAX measures and filters to work consistently across the dashboard.
-
----
-
 # 🔍 Business Insights
 
 The dashboard enables users to identify:
@@ -368,30 +231,6 @@ This dashboard helps answer:
 
 ---
 
-# 📁 Project Structure
-
-```text
-mobile-sales-powerbi-analytics/
-│
-├── README.md
-│
-├── PowerBI/
-│   └── Mobile_Sales_Dashboard.pbix
-│
-├── Screenshots/
-│   ├── 01-mobile-sales-overview.png
-│   ├── 02-mtd-qtd-ytd-analysis.png
-│   └── 03-same-period-last-year.png
-│
-├── Documentation/
-│   └── Mobile_Sales_PowerBI_Project_Documentation.pdf
-│
-└── Dataset/
-    └── mobile_sales.csv
-```
-
----
-
 # 🚀 How to Use
 
 ### Step 1 — Download the repository
@@ -434,64 +273,6 @@ Use the available:
 
 to explore the sales data.
 
----
-
-# 📚 Documentation
-
-Detailed technical documentation is available here:
-
-**[Project Documentation](Documentation/Mobile_Sales_PowerBI_Project_Documentation.pdf)**
-
-It includes:
-
-* Project overview
-* Business problem
-* Objectives
-* Dashboard explanation
-* KPIs
-* Time intelligence
-* DAX
-* Business impact
-* Project structure
-
-# 🎯 Skills Demonstrated
-
-This project demonstrates practical skills in:
-
-### Power BI
-
-* Dashboard Design
-* Interactive Reports
-* Slicers
-* KPI Cards
-* Tables
-* Charts
-* Maps
-* Filters
-
-### DAX
-
-* Aggregation
-* CALCULATE
-* DIVIDE
-* Time Intelligence
-* MTD
-* QTD
-* YTD
-* Same Period Last Year
-* Growth Analysis
-
-### Data Analytics
-
-* Sales Analysis
-* Product Analysis
-* Customer Analysis
-* Geographic Analysis
-* Payment Analysis
-* Trend Analysis
-* Business Intelligence
-
----
 
 # 💼 Business Impact
 
