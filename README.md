@@ -8,21 +8,6 @@ The **Mobile Sales Analytics Dashboard** is an interactive Business Intelligence
 
 The project transforms mobile sales data into an interactive dashboard that helps analyze:
 
-
-## 📊 Dashboard Preview
-
-### 1. Mobile Sales Overview
-
-![Mobile Sales Overview](Screenshots/mobile-sales-overview.png.png)
-
-### 2. MTD / QTD / YTD Analysis
-
-![MTD QTD YTD Analysis](Screenshots/mtd-qtd-ytd-analysis.png.png)
-
-### 3. Same Period Last Year
-
-![Same Period Last Year](Screenshots/same-period-last-year.png.png)
-
 * 💰 Total Sales
 * 📦 Total Quantity
 * 🧾 Total Transactions
@@ -39,6 +24,23 @@ The project transforms mobile sales data into an interactive dashboard that help
 The main goal is to convert raw sales data into meaningful business insights that can support **data-driven decision-making**.
 
 ---
+
+
+## 📊 Dashboard Preview
+
+### 1. Mobile Sales Overview
+
+![Mobile Sales Overview](Screenshots/mobile-sales-overview.png.png)
+
+### 2. MTD / QTD / YTD Analysis
+
+![MTD QTD YTD Analysis](Screenshots/mtd-qtd-ytd-analysis.png.png)
+
+### 3. Same Period Last Year
+
+![Same Period Last Year](Screenshots/same-period-last-year.png.png)
+
+
 
 # 🎯 Business Problem
 
